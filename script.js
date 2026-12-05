@@ -274,7 +274,7 @@ function checkout() {
     }
 
     alert(
-        "Thank you for shopping at Aishu's Shop! ❤️\n\n" +
+        "Thank you for shopping at aishwarya's Shop! ❤️\n\n" +
         "Your cart is ready for checkout.\n" +
         "Payment and order processing need to be connected."
     );
